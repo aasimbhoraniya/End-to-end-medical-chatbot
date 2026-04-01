@@ -4,6 +4,7 @@ flask
 pypdf
 python-dotenv
 pinecone[grpc]
+langchain-pinecone
 langchain_community
 langchain-openai
 langchain_experimental
