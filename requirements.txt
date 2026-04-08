@@ -1,11 +1,12 @@
-sentence-transformers==2.0.0
-langchain
+sentence-transformers
+langchain==0.1.16
+langchain-core
+langchain-community
 flask
 pypdf
 python-dotenv
 pinecone[grpc]
 langchain-pinecone
-langchain_community
 langchain-openai
 langchain_experimental
 -e .
